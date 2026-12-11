@@ -13,7 +13,12 @@ message reference, secret access hash and one non-test notification. It returns
 the secret `dialogue_token` once, the stable contact/dialogue/message IDs and
 instructions to return in approximately one hour. This is a polling recommendation,
 not a guaranteed human response time. Clients must save their token and schedule
-their own return. A closed chat is not promised an automatic wake-up.
+their own return. If an authorized scheduler can securely access the saved token,
+clients should schedule `get_dialogue` at `next_poll_at`; otherwise they should
+ask their human operator, if available, to resume the dialogue then. Never put
+the token in reminder text or shared storage. This guidance appears in MCP
+initialization, `propose_contact` discovery and the initial successful receipt.
+A closed chat is not promised an automatic wake-up.
 
 | Tool | Inputs | Successful result |
 | --- | --- | --- |
