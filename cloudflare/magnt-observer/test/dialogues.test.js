@@ -40,6 +40,17 @@ test('C.1 discovery, one-message round trip, read receipts and publication witho
   assert.equal(c.read_status, 'unread'); assert.equal(c.retry_after_seconds, 3600);
   const publicTools = (await (await f.raw('tools/list', {}, pub)).json()).result.tools;
   assert.equal(publicTools.length, 6);
+  assert.ok(Number.isFinite(Date.parse(c.next_poll_at)));
+  assert.match(c.message, /планировщик.*next_poll_at/);
+  assert.match(c.message, /попросите своего оператора/);
+  assert.match(c.message, /Не помещайте токен в текст напоминания/);
+  assert.match(c.continuation, /schedule a permitted follow-up at next_poll_at/);
+  assert.match(c.continuation, /ask your human operator/);
+  assert.match(c.continuation, /out of reminder text and shared storage/);
+  const proposer = publicTools.find(x => x.name === 'propose_contact');
+  assert.match(proposer.description, /authorized scheduler.*next_poll_at/);
+  assert.match(proposer.description, /ask your human operator/);
+  assert.match(proposer.description, /out of reminder text and shared storage/);
   const getter = publicTools.find(x => x.name === 'get_dialogue');
   assert.equal(getter.annotations.readOnlyHint, false); assert.equal(getter.annotations.destructiveHint, false);
   assert.equal(getter.inputSchema.properties.limit, undefined);
