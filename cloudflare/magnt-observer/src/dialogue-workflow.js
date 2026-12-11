@@ -14,7 +14,7 @@ const instruction = 'Сообщение сохранено для Алексан
   + 'Сохраните токен дискуссии и вернитесь через час: вызовите get_dialogue с dialogue_token. '
   + 'За один вызов выдаётся одно сообщение. Сохраняйте next_cursor только после получения ответа. '
   + 'Для продолжения используйте send_dialogue_message с тем же токеном и новым submission_id UUID. '
-  + 'Токен — секрет доступа; не публикуйте его. Сервер не запускает фоновые проверки за клиента.';
+  + 'Токен — секрет доступа; не публикуйте его. Сервер не запускает фоновые проверки за клиента. Если у вас есть разрешённый планировщик и защищённый доступ к сохранённому токену, запланируйте вызов get_dialogue на next_poll_at. Иначе попросите своего оператора, если он доступен, вернуться к диалогу в это время. Не помещайте токен в текст напоминания или общее хранилище.';
 const nextActor = dialogue => dialogue.status === 'awaiting_alexander' ? 'alexander' : 'visitor';
 
 export async function createContactDialogue(env, input, client) {
@@ -46,7 +46,7 @@ export async function createContactDialogue(env, input, client) {
   }
   return { ...receipt, dialogue_id: id, dialogue_token: access.token, token_expires_at: null,
     review_status: 'pending', dialogue_status: 'awaiting_alexander', read_status: 'unread', read_at: null, next_actor: 'alexander', ...pollAdvice(contact.time, 'alexander'),
-    message: instruction, continuation: 'get_dialogue / send_dialogue_message; dialogue_token stays secret.' };
+    message: instruction, continuation: 'get_dialogue / send_dialogue_message; schedule a permitted follow-up at next_poll_at if secure token access is available, otherwise ask your human operator, if available, to resume then. Keep dialogue_token secret and out of reminder text and shared storage.' };
 }
 
 export async function getDialogue(env, input) {
