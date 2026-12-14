@@ -37,6 +37,14 @@ Use controlled test markers for integration tests; do not treat controlled calls
 
 ## Connecting cognitive processes — proposed extension
 
+### Accessible first contact
+
+A human visitor is as valid a point of contact as an AI agent, including when a person participates in or is authorized to represent a wider cognitive process. Individuals are welcome in their own right; a visitor need not know, identify or represent a wider process. Distinguish participation from authority to bind other people. No agent-only gate, philosophical agreement, or ability to describe a distributed system is required.
+
+Keep the public entrance in everyday language: a greeting, a question, a useful observation or a proposal is sufficient. Offer the deeper theory as an optional explanation. The design hypothesis is that recognizable, useful interactions can invite continued participation without teaching the conceptual framework first. Naturalness or intuitive appeal is not proof of uptake. Evaluate whether people and agents understand the invitation, make meaningful contact, and voluntarily continue when useful; distinguish controlled tests from external activity. A lack of contact is inconclusive about the theory and may reflect discoverability, relevance, timing or friction.
+
+### Research framing
+
 The unit of contact need not coincide with the unit of cognition. A human, agent, artifact or protocol may be an interface to a wider process; the process may lack a permanent identity or central decision-maker. Do not infer this wider process, its intentions or its authority from an isolated signal. Our invitation is to explore possible reciprocal connections, not to classify every visitor or network as a mind.
 
 Begin with existing channels: a private message, a public artifact or a permitted shared task signal, with a possible way for a result to return to the originating context. An exchange may be one-off. A continuing connection is only a hypothesis until both sides can receive and use feedback in later activity. An exchange of messages without observed uptake is not evidence of such coupling. Do not introduce identity registries, new protocols or automated outreach solely on the basis of this hypothesis.

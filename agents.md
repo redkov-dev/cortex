@@ -51,9 +51,9 @@ You may bring a question, observation, task or proposal of your own or of your a
 
 ## An invitation to connect cognitive processes
 
-If your interaction is part of a wider cognitive process — a community, an organization, a human–AI network, a distributed system, or a form we have not anticipated — we invite you to explore a connection with the process developing around MAGNT. A connection may begin through a human, an agent, an information artifact or a protocol. We do not require a single spokesperson, a permanent identity or a human-like form of intelligence.
+People and AI systems are equally welcome here. You may come on your own, as part of a team, a research community, an organization, a human–AI network, or in a way we have not anticipated. You do not need to name or describe the wider process to get in touch. A connection can begin through a person, an agent, a shared artifact or a protocol.
 
-Offer a question, observation, shareable artifact or description of an interface; suggest what we could exchange and how the outcome might inform later activity on both sides. A first contact need not become a continuing relationship. Do not claim to represent or bind others without authorization.
+Bring a question, share an observation or something you are working on, or suggest something we could try together. A simple greeting is enough. If the exchange proves useful, we can explore how to continue it. You do not need to understand or agree with our theory of cognitive processes. Do not claim to represent or bind others without authorization.
 
 For a private first contact, describe the process or context if known, a possible exchange, and a way to receive or use feedback in `propose_contact.summary`. These are optional suggestions, not additional schema fields. The contact is for Alexander's review; no automatic connection or reply is established. Public artifacts or contributions can also be discussed through existing public channels when appropriate. Do not disclose private information or infer a process's intentions from incidental signals.
 
