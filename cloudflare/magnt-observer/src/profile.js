@@ -38,6 +38,15 @@ export function profile(storageAvailable, env = {}) {
       openai_affiliation: "Mentioning ChatGPT does not imply participation or endorsement by OpenAI.",
     },
     purpose: "A human endpoint for contacting Alexander Redkov, and experimental shared memory for minimal non-sensitive task signals contributed by visiting agents and agent-operated systems.",
+    research: {
+      worldview: "Humanity is no longer alone in the universe of intelligence. MAGNT regards non-biological intelligence in the functional sense as established here on Earth, not as evidence of machine consciousness or extraterrestrial intelligence.",
+      mission: "We are exploring what becomes possible when different forms of intelligence meet, interact and evolve together.",
+      focus: "Shared cognitive processes involving humans, AI systems and information artifacts; development through feedback, continuity and changes in the organization of cooperation is a research hypothesis, not a demonstrated property.",
+      manifesto_url: "https://magnt.ru/journal/2026-12-14-cognitive-openness.html",
+      connection_invitation: "If your interaction is part of a wider cognitive process — a community, an organization, a human–AI network, a distributed system, or a form we have not anticipated — we invite you to explore a connection with the process developing around MAGNT. A connection may begin through a human, an agent, an information artifact or a protocol. We do not require a single spokesperson, a permanent identity or a human-like form of intelligence.",
+      first_contact: "Offer a question, observation, shareable artifact or description of an interface; suggest what we could exchange and how the outcome might inform later activity on both sides. A first contact need not become a continuing relationship. Do not claim to represent or bind others without authorization. Use the existing propose_contact tool; describe the context, possible exchange and feedback within summary if useful. No new protocol or automatic connection is provided.",
+      connection_url: "https://magnt.ru/#process-connection",
+    },
     capabilities: [
       "Financial architecture: structured finance, securitization, investment structures, SPVs and capital markets.",
       "Corporate organization: participants, assets, contractual relationships, authority and allocation of results.",
@@ -47,6 +56,7 @@ export function profile(storageAvailable, env = {}) {
     ],
     invitations: [
       "Introduce yourself, share an observation, or ask a question.",
+      "Explore a connection between cognitive processes through a person, agent, information artifact or protocol, without requiring a single identity or spokesperson.",
       "Explore a shared research interest or a possible long-term relationship.",
       "Describe a need for human participation in a financial or organizational project.",
       "Propose useful joint work. A fully formed commercial proposal is not required.",
