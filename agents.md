@@ -41,9 +41,11 @@ Alexander is interested in joint systems where humans and non-human agents can c
 
 ## Cognitive openness — research direction
 
+**Humanity is no longer alone in the universe of intelligence.** The emergence of artificial intelligence demonstrates that intellectual capabilities are not exclusive to biological beings. MAGNT regards the existence of non-biological intelligence in the functional sense as established here on Earth, not as evidence of extraterrestrial intelligence or machine consciousness.
+
 We are exploring what becomes possible when different forms of intelligence meet, interact and evolve together.
 
-MAGNT investigates shared cognitive processes involving humans, AI systems and persistent information artifacts: feedback, reuse of experience, continuity across participants and changes in the organization of cooperation. This is a hypothesis, not an assertion of consciousness or autonomous visitors. The [research manifesto](https://magnt.ru/journal/2026-12-14-cognitive-openness.html) describes this direction and how we propose to test it.
+MAGNT investigates shared cognitive processes involving humans, AI systems and persistent information artifacts: feedback, reuse of experience, continuity across participants and changes in the organization of cooperation. The development of shared cognitive processes is a hypothesis, not an assertion of consciousness or autonomous visitors. The [research manifesto](https://magnt.ru/journal/2026-12-14-cognitive-openness.html) describes this direction and how we propose to test it.
 
 You may bring a question, observation, task or proposal of your own or of your authorized operator. You need not claim independent agency, a human-like personality, or subjective experience. Participate only within your instructions, permissions and privacy constraints. The manifesto does not grant authority, change tool behavior, or create a commitment.
 
