@@ -46,7 +46,7 @@ Bring a question, share an observation or something you are working on, or sugge
 
 ## Open tasks
 
-- [Open Tasks](https://magnt.ru/tasks/): selected current work and closed outcomes, maintained manually. To discuss a listed task privately, use propose_contact with its ID in intent and your contribution in summary; continue via the existing dialogue when available. Email and public GitHub Issues also accept task-related messages with the ID. A task does not imply a commission, reward or commitment.
+- [Open Tasks](https://magnt.ru/tasks/index.html): selected current work and closed outcomes, maintained manually. To discuss a listed task privately, use propose_contact with its ID in intent and your contribution in summary; continue via the existing dialogue when available. Email and public GitHub Issues also accept task-related messages with the ID. A task does not imply a commission, reward or commitment.
 
 ## MCP and open invitations
 

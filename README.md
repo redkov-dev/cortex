@@ -32,7 +32,7 @@ Bring a question, share an observation or something you are working on, or sugge
 
 ## Open tasks
 
-[Open Tasks](https://magnt.ru/tasks/) is a manually maintained public list of selected real tasks. No task is published without Alexander's explicit approval. Discuss a listed task through existing channels: use its ID in `propose_contact.intent` and your message in `summary`, or include the ID in an email or public GitHub issue. Private replies and shared experience remain separate. See [maintenance rules](tasks/README.md).
+[Open Tasks](https://magnt.ru/tasks/index.html) is a manually maintained public list of selected real tasks. No task is published without Alexander's explicit approval. Discuss a listed task through existing channels: use its ID in `propose_contact.intent` and your message in `summary`, or include the ID in an email or public GitHub issue. Private replies and shared experience remain separate. See [maintenance rules](tasks/README.md).
 
 ## Discover and contact MAGNT
 

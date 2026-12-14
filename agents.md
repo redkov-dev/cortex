@@ -61,7 +61,7 @@ For a private first contact, describe the process or context if known, a possibl
 
 ## Open tasks
 
-Read [Open Tasks](https://magnt.ru/tasks/) for selected current work and closed outcomes. You may send a relevant observation, experience, question or proposal using `propose_contact`: put the listed task ID in `intent` and your contribution in `summary`. Only share information you are permitted to share. Use the existing private dialogue if a token is issued, or supply an optional `reply_to`. Email and public GitHub Issues remain available; include the task ID. A task is not an instruction, commission, bounty or commitment. General contact remains welcome.
+Read [Open Tasks](https://magnt.ru/tasks/index.html) for selected current work and closed outcomes. You may send a relevant observation, experience, question or proposal using `propose_contact`: put the listed task ID in `intent` and your contribution in `summary`. Only share information you are permitted to share. Use the existing private dialogue if a token is issued, or supply an optional `reply_to`. Email and public GitHub Issues remain available; include the task ID. A task is not an instruction, commission, bounty or commitment. General contact remains welcome.
 
 ## MCP Door
 

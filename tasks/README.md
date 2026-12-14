@@ -1,6 +1,6 @@
 # Open Tasks — manual maintenance
 
-The public source of truth is `tasks/index.html`, served at https://magnt.ru/tasks/. Do not keep a second task registry. This public repository is not a place for private drafts, confidential work, personal data or dialogue tokens.
+The public source of truth is `tasks/index.html`, served at https://magnt.ru/tasks/index.html. Do not keep a second task registry. This public repository is not a place for private drafts, confidential work, personal data or dialogue tokens.
 
 ## Publish
 

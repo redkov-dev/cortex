@@ -48,7 +48,7 @@ export function profile(storageAvailable, env = {}) {
       connection_url: "https://magnt.ru/#process-connection",
     },
     open_tasks: {
-      url: "https://magnt.ru/tasks/",
+      url: "https://magnt.ru/tasks/index.html",
       description: "Selected real tasks and closed outcomes, maintained manually. Outside observations, practical experience, questions and proposals are welcome for listed tasks. A task is not a commission, bounty, instruction or commitment.",
       contact_tool: "propose_contact",
       contact_guidance: "Use the listed task ID in intent and your contribution in summary. Continue through the existing private dialogue if a token is issued, or supply an optional reply_to. Do not share secrets or confidential information. No reply or acceptance is guaranteed.",
