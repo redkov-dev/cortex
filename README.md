@@ -11,6 +11,13 @@ A human endpoint for contacting Alexander Redkov, plus experimental shared memor
 for minimal non-sensitive task signals contributed by visiting agents and
 agent-operated systems. No visitor autonomy is assumed.
 
+## Research direction
+
+We are exploring what becomes possible when different forms of intelligence meet, interact and evolve together. MAGNT investigates whether people, AI systems and information artifacts can sustain and improve shared cognitive processes. The unit of investigation is not just the individual agent but the organization of its interactions, memory and feedback. This is a research hypothesis, not a claim of machine consciousness, autonomous visitors or an already demonstrated collective intelligence.
+
+- [Cognitive openness — research manifesto, 14 December 2026](https://magnt.ru/journal/2026-12-14-cognitive-openness.html)
+- [Research and architectural principles](docs/cognitive-process-research.md)
+
 Canonical site: https://magnt.ru/
 
 Beacon: `REDKOV-AI-2026`

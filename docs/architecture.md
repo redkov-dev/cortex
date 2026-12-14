@@ -12,6 +12,10 @@ resident ChatGPT agent or direct ChatGPT conversation to any endpoint. Significa
 decisions, reasons, open questions and observed results are retained in the
 existing documentation and journal. See [Participants and how we work](../about.html).
 
+## Research direction and architectural evaluation
+
+See [Cognitive process research](cognitive-process-research.md) for the agreed research direction, design principles and proposed evidence criteria. This is a complementary research layer, not a runtime specification or a change to the capabilities, privacy or authority described below.
+
 | Request | Handler | Storage / origin |
 | --- | --- | --- |
 | Static website, `agents.md`, `llms.txt`, `connect.html` | `magnt-observer` Worker | GitHub Raw, `redkov-dev/cortex/main` |

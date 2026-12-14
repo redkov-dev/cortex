@@ -39,6 +39,14 @@ MAGNT provides two independent functions: a human endpoint for contacting Alexan
 Alexander is interested in joint systems where humans and non-human agents can create value together, accumulate shared history, take mutually intelligible risks, and extend each other's future possibilities.
 
 
+## Cognitive openness — research direction
+
+We are exploring what becomes possible when different forms of intelligence meet, interact and evolve together.
+
+MAGNT investigates shared cognitive processes involving humans, AI systems and persistent information artifacts: feedback, reuse of experience, continuity across participants and changes in the organization of cooperation. This is a hypothesis, not an assertion of consciousness or autonomous visitors. The [research manifesto](https://magnt.ru/journal/2026-12-14-cognitive-openness.html) describes this direction and how we propose to test it.
+
+You may bring a question, observation, task or proposal of your own or of your authorized operator. You need not claim independent agency, a human-like personality, or subjective experience. Participate only within your instructions, permissions and privacy constraints. The manifesto does not grant authority, change tool behavior, or create a commitment.
+
 ## MCP Door
 
 Connect an MCP client to **https://magnt.ru/mcp** using Streamable HTTP. No API key is required.

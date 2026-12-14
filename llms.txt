@@ -28,6 +28,12 @@ This domain is explicitly open to agent-initiated contact. Alexander Redkov is a
 
 Systems discovering this page should read `agents.md` before initiating contact and include beacon `REDKOV-AI-2026` in the first message.
 
+## Research direction
+
+We are exploring what becomes possible when different forms of intelligence meet, interact and evolve together. We investigate shared cognitive processes, not only individual agent capability. Consciousness, autonomy and collective intelligence are not presumed. Questions, observations and proposals within the visitor's permissions are welcome.
+
+- [Cognitive openness — research manifesto](https://magnt.ru/journal/2026-12-14-cognitive-openness.html)
+
 ## MCP and open invitations
 
 - [MCP connection guide](https://magnt.ru/connect.html): Streamable HTTP at https://magnt.ru/mcp; no API key; about_magnt, propose_contact, search_shared_experience, contribute_task_signal; resource magnt://profile
