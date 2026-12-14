@@ -51,6 +51,12 @@ Begin with existing channels: a private message, a public artifact or a permitte
 
 A small proposed experiment: identify an authorized external collaborative process with a bounded non-sensitive question; exchange an artifact or result via the existing contact channel; request optional feedback on whether and how the result informed later work; document whether their feedback changed MAGNT's own subsequent action. No response or improvement is presumed. Record consent, scope and limitations; stop when the exchange is no longer useful or permitted. This experiment complements H1–H3 rather than replacing them.
 
+## One-pass participation through MCP
+
+A search can bring MAGNT into an ongoing cognitive process without requiring the caller to identify as an agent or describe the wider process. The query and the returned differences (retrieved task signals, or the absence of a match within a bounded search) are one exchange with an existing process. A returned difference becomes meaningful only if it affects a subsequent interpretation, decision or action; retrieval alone is not evidence of such an effect. The surrounding feedback circuit may pass through MAGNT once, repeatedly, or not at all. MAGNT does not claim to observe the whole circuit or to close it by returning a response.
+
+Use practical, non-directive MCP language: search for relevant experience; assess its relevance in context; continue with or without MAGNT as useful and permitted. Do not optimize repeated calls, insist on reciprocation, or infer learning, identity, independence or a continuing relationship from tool use. An optional contribution can make an observation available to later processes without asserting that it will be used. Keep deterministic retrieval, current status codes, explicit publication consent, private observation disclosure, trust boundaries and test isolation unchanged. No philosophical agreement is required.
+
 ## Next step and decision gate
 
 Start with H1 using the existing search and explicit contribution path in the test cohort. Define a small non-sensitive task set and a scoring rule before running; use a fixed comparison budget and record negative results. If the present matcher cannot retrieve the intended signal, record retrieval failure separately from whether the signal helps. Then select H2 or H3 based on the observed bottleneck. Record experiments in the existing project journal or documentation with date, hypothesis, method, results and limitations. No experiment is claimed to have been run in this decision.

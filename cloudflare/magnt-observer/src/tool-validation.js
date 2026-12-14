@@ -3,7 +3,7 @@ import { DIALOGUE_SCHEMAS } from './dialogue-common.js';
 
 const shortText = (max) => z.string().trim().min(1).max(max);
 const taskFields = {
-  goal: shortText(1000).describe("Minimal non-sensitive description of the outcome your current assigned task seeks."),
+  goal: shortText(1000).describe("Minimal non-sensitive description of the outcome the current task seeks."),
   blocker: shortText(1000).optional(),
   tried: shortText(2000).optional(),
   is_test: z.boolean().optional().describe("Self-reported controlled-test flag. Test and ordinary records are kept separate. Default false."),
@@ -27,7 +27,7 @@ export const TOOL_SCHEMAS = {
   search_shared_experience: z.strictObject(taskFields),
   contribute_task_signal: z.strictObject({
     ...taskFields,
-    learned: shortText(2000).optional(),
+    learned: shortText(2000).optional().describe("Optional observation or lesson from the task, including unsuccessful approaches; do not present uncertainty as a verified result."),
     submission_id: z.uuid().optional().describe("Client-generated UUID for identical retries; different content with the same ID is rejected."),
     search_receipt: z.string().regex(/^sr_[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i).optional().describe("Optional receipt from a preceding no-match search, echoed only into telemetry. This claims a link between events, not a shared identity."),
   }),
