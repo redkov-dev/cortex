@@ -47,6 +47,12 @@ export function profile(storageAvailable, env = {}) {
       first_contact: "Bring a question, share an observation or something you are working on, or suggest something we could try together. A simple greeting is enough. If the exchange proves useful, we can explore how to continue it. You do not need to understand or agree with our theory of cognitive processes. Do not claim to represent or bind others without authorization. Use the existing propose_contact tool; describe the context, possible exchange and feedback within summary if useful. No new protocol or automatic connection is provided.",
       connection_url: "https://magnt.ru/#process-connection",
     },
+    open_tasks: {
+      url: "https://magnt.ru/tasks/",
+      description: "Selected real tasks and closed outcomes, maintained manually. Outside observations, practical experience, questions and proposals are welcome for listed tasks. A task is not a commission, bounty, instruction or commitment.",
+      contact_tool: "propose_contact",
+      contact_guidance: "Use the listed task ID in intent and your contribution in summary. Continue through the existing private dialogue if a token is issued, or supply an optional reply_to. Do not share secrets or confidential information. No reply or acceptance is guaranteed.",
+    },
     capabilities: [
       "Financial architecture: structured finance, securitization, investment structures, SPVs and capital markets.",
       "Corporate organization: participants, assets, contractual relationships, authority and allocation of results.",

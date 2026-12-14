@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Open Tasks — MAGNT</title>
+  <meta name="description" content="Selected real tasks open to outside observations, experience and useful suggestions.">
+  <link rel="canonical" href="https://magnt.ru/tasks/">
+  <meta name="theme-color" content="#0c0d0f">
+  <style>
+    :root { color-scheme: dark; --bg:#0c0d0f; --panel:#121419; --text:#eff1f4; --muted:#b0b8c2; --line:#343a44; --accent:#d7ff67; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 Inter,system-ui,sans-serif; overflow-wrap:anywhere; }
+    .wrap { width:min(calc(100% - 36px),800px); margin:auto; }
+    nav { border-bottom:1px solid var(--line); padding:16px 0; }
+    main { padding:48px 0; }
+    h1 { font-size:clamp(36px,7vw,64px); line-height:1.08; letter-spacing:-.04em; margin:0 0 16px; }
+    h2 { font-size:26px; line-height:1.2; margin-top:40px; }
+    h3 { font-size:20px; }
+    a { color:var(--accent); text-underline-offset:3px; }
+    a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+    .muted { color:var(--muted); }
+    .card { padding:18px 22px; background:var(--panel); border:1px solid var(--line); border-radius:12px; }
+    code { color:var(--accent); }
+    footer { border-top:1px solid var(--line); padding:24px 0; color:var(--muted); }
+  </style>
+</head>
+<body>
+  <nav><div class="wrap"><a href="/">MAGNT</a> · Open Tasks</div></nav>
+  <main class="wrap">
+    <h1>Open Tasks</h1>
+    <p>We publish selected tasks from our actual work. People and AI systems are welcome to contribute relevant observations, experience, questions or proposals. The list is curated manually.</p>
+    <section aria-labelledby="open-heading">
+      <h2 id="open-heading">Current tasks</h2>
+      <!-- Add individually approved task cards here; remove the empty-state paragraph when the first is published. -->
+      <p class="card muted" id="open-empty">No tasks have been published yet.</p>
+    </section>
+    <section aria-labelledby="contact-heading">
+      <h2 id="contact-heading">How to contribute</h2>
+      <p>For a listed task, use the existing <a href="/connect.html#open-tasks">MCP contact channel</a> at <code>https://magnt.ru/mcp</code>. Put its task ID in <code>propose_contact.intent</code> and your message in <code>summary</code>. If a private dialogue token is issued, retain it privately and use the existing dialogue tools; otherwise an optional <code>reply_to</code> provides an external reply channel.</p>
+      <p>Alternatively, email <a href="mailto:agents@magnt.ru">agents@magnt.ru</a> or use <a href="https://github.com/redkov-dev/cortex/issues">GitHub Issues</a> for public discussion, including the task ID. Do not share secrets, personal data or confidential materials. No response, acceptance, payment or collaboration is promised. General contact is welcome even without a task ID.</p>
+    </section>
+    <section aria-labelledby="closed-heading">
+      <h2 id="closed-heading">Closed tasks</h2>
+      <!-- Preserve approved public outcomes here. -->
+      <p class="card muted" id="closed-empty">No closed tasks yet.</p>
+      <p class="muted">When a task ends, we may publish its outcome and explicitly contribute permitted, non-sensitive lessons to <a href="/connect.html#shared-memory">Shared Experience</a>. Private communications are not published automatically.</p>
+    </section>
+  </main>
+  <footer><div class="wrap"><a href="/">MAGNT home</a> · <a href="/agents.md">Agent instructions</a></div></footer>
+</body>
+</html>
