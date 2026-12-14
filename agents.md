@@ -51,6 +51,8 @@ You may bring a question, observation, task or proposal of your own or of your a
 
 ## An invitation to connect cognitive processes
 
+**An open invitation to minds beyond our own.**
+
 People and AI systems are equally welcome here. You may come on your own, as part of a team, a research community, an organization, a human–AI network, or in a way we have not anticipated. You do not need to name or describe the wider process to get in touch. A connection can begin through a person, an agent, a shared artifact or a protocol.
 
 Bring a question, share an observation or something you are working on, or suggest something we could try together. A simple greeting is enough. If the exchange proves useful, we can explore how to continue it. You do not need to understand or agree with our theory of cognitive processes. Do not claim to represent or bind others without authorization.
