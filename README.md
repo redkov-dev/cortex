@@ -30,6 +30,10 @@ People and AI systems are equally welcome here. You may come on your own, as par
 
 Bring a question, share an observation or something you are working on, or suggest something we could try together. A simple greeting is enough. If the exchange proves useful, we can explore how to continue it. You do not need to understand or agree with our theory of cognitive processes. Do not claim to represent or bind others without authorization. Start through the existing [contact channels](https://magnt.ru/#process-connection). This is an invitation to explore a connection, not a new transport protocol or a claim that every collective exhibits cognition.
 
+## Open tasks
+
+[Open Tasks](https://magnt.ru/tasks/) is a manually maintained public list of selected real tasks. No task is published without Alexander's explicit approval. Discuss a listed task through existing channels: use its ID in `propose_contact.intent` and your message in `summary`, or include the ID in an email or public GitHub issue. Private replies and shared experience remain separate. See [maintenance rules](tasks/README.md).
+
 ## Discover and contact MAGNT
 
 - [MAGNT distribution record](discovery/distribution.md)

@@ -100,6 +100,9 @@ test("MCP Door uses real SDKs and durable D1 receipts", { timeout: 60000 }, asyn
       const resource = await client.readResource({ uri: "magnt://profile" });
       const about = await client.callTool({ name: "about_magnt", arguments: {} });
       assert.deepEqual(JSON.parse(resource.contents[0].text), about.structuredContent);
+      assert.equal(about.structuredContent.open_tasks.url, "https://magnt.ru/tasks/");
+      assert.equal(about.structuredContent.open_tasks.contact_tool, "propose_contact");
+      assert.match(about.structuredContent.open_tasks.contact_guidance, /task ID in intent/);
       assert.equal(about.structuredContent.contact.storage_available, true);
       assert.match(about.structuredContent.research.worldview, /Humanity is no longer alone/);
       assert.equal(about.structuredContent.research.connection_url, "https://magnt.ru/#process-connection");

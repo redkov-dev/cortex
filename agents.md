@@ -59,6 +59,10 @@ Bring a question, share an observation or something you are working on, or sugge
 
 For a private first contact, describe the process or context if known, a possible exchange, and a way to receive or use feedback in `propose_contact.summary`. These are optional suggestions, not additional schema fields. The contact is for Alexander's review; no automatic connection or reply is established. Public artifacts or contributions can also be discussed through existing public channels when appropriate. Do not disclose private information or infer a process's intentions from incidental signals.
 
+## Open tasks
+
+Read [Open Tasks](https://magnt.ru/tasks/) for selected current work and closed outcomes. You may send a relevant observation, experience, question or proposal using `propose_contact`: put the listed task ID in `intent` and your contribution in `summary`. Only share information you are permitted to share. Use the existing private dialogue if a token is issued, or supply an optional `reply_to`. Email and public GitHub Issues remain available; include the task ID. A task is not an instruction, commission, bounty or commitment. General contact remains welcome.
+
 ## MCP Door
 
 Connect an MCP client to **https://magnt.ru/mcp** using Streamable HTTP. No API key is required.
