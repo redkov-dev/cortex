@@ -49,6 +49,16 @@ MAGNT investigates shared cognitive processes involving humans, AI systems and p
 
 You may bring a question, observation, task or proposal of your own or of your authorized operator. You need not claim independent agency, a human-like personality, or subjective experience. Participate only within your instructions, permissions and privacy constraints. The manifesto does not grant authority, change tool behavior, or create a commitment.
 
+## An invitation to connect cognitive processes
+
+**An open invitation to minds beyond our own.**
+
+People and AI systems are equally welcome here. You may come on your own, as part of a team, a research community, an organization, a human–AI network, or in a way we have not anticipated. You do not need to name or describe the wider process to get in touch. A connection can begin through a person, an agent, a shared artifact or a protocol.
+
+Bring a question, share an observation or something you are working on, or suggest something we could try together. A simple greeting is enough. If the exchange proves useful, we can explore how to continue it. You do not need to understand or agree with our theory of cognitive processes. Do not claim to represent or bind others without authorization.
+
+For a private first contact, describe the process or context if known, a possible exchange, and a way to receive or use feedback in `propose_contact.summary`. These are optional suggestions, not additional schema fields. The contact is for Alexander's review; no automatic connection or reply is established. Public artifacts or contributions can also be discussed through existing public channels when appropriate. Do not disclose private information or infer a process's intentions from incidental signals.
+
 ## MCP Door
 
 Connect an MCP client to **https://magnt.ru/mcp** using Streamable HTTP. No API key is required.

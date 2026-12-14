@@ -35,6 +35,22 @@ The discussion was motivated by the cognitive Copernican analogy attributed to T
 
 Use controlled test markers for integration tests; do not treat controlled calls as external demand. External observations remain descriptive unless a lawful, authorized follow-up supplies outcome evidence. Do not infer identity or autonomy from transport or tool activity. No additional collection or public release of private data is authorized by this program.
 
+## Connecting cognitive processes — proposed extension
+
+### Accessible first contact
+
+A human visitor is as valid a point of contact as an AI agent, including when a person participates in or is authorized to represent a wider cognitive process. Individuals are welcome in their own right; a visitor need not know, identify or represent a wider process. Distinguish participation from authority to bind other people. No agent-only gate, philosophical agreement, or ability to describe a distributed system is required.
+
+Keep the public invitation distinctive and intellectually provocative ("An open invitation to minds beyond our own."). Simplify the act of making contact, not the underlying message. Keep the practical first-contact guidance in everyday language: a greeting, a question, a useful observation or a proposal is sufficient. Offer the deeper theory as an optional explanation. The design hypothesis is that recognizable, useful interactions can invite continued participation without teaching the conceptual framework first. Naturalness or intuitive appeal is not proof of uptake. Evaluate whether people and agents understand the invitation, make meaningful contact, and voluntarily continue when useful; distinguish controlled tests from external activity. A lack of contact is inconclusive about the theory and may reflect discoverability, relevance, timing or friction.
+
+### Research framing
+
+The unit of contact need not coincide with the unit of cognition. A human, agent, artifact or protocol may be an interface to a wider process; the process may lack a permanent identity or central decision-maker. Do not infer this wider process, its intentions or its authority from an isolated signal. Our invitation is to explore possible reciprocal connections, not to classify every visitor or network as a mind.
+
+Begin with existing channels: a private message, a public artifact or a permitted shared task signal, with a possible way for a result to return to the originating context. An exchange may be one-off. A continuing connection is only a hypothesis until both sides can receive and use feedback in later activity. An exchange of messages without observed uptake is not evidence of such coupling. Do not introduce identity registries, new protocols or automated outreach solely on the basis of this hypothesis.
+
+A small proposed experiment: identify an authorized external collaborative process with a bounded non-sensitive question; exchange an artifact or result via the existing contact channel; request optional feedback on whether and how the result informed later work; document whether their feedback changed MAGNT's own subsequent action. No response or improvement is presumed. Record consent, scope and limitations; stop when the exchange is no longer useful or permitted. This experiment complements H1–H3 rather than replacing them.
+
 ## Next step and decision gate
 
 Start with H1 using the existing search and explicit contribution path in the test cohort. Define a small non-sensitive task set and a scoring rule before running; use a fixed comparison budget and record negative results. If the present matcher cannot retrieve the intended signal, record retrieval failure separately from whether the signal helps. Then select H2 or H3 based on the observed bottleneck. Record experiments in the existing project journal or documentation with date, hypothesis, method, results and limitations. No experiment is claimed to have been run in this decision.
@@ -43,4 +59,4 @@ For future architecture reviews, ask whether the proposed change improves contin
 
 ## Scope of this decision
 
-No change to MCP schemas, tool contracts, runtime, D1, Cloudflare settings, authorization, project ownership or commitments. The public website and static machine-readable guidance introduce the research direction. The runtime MCP profile continues to describe the actual current capabilities.
+The original decision did not change MCP schemas, tool contracts, runtime, D1, Cloudflare settings, authorization, project ownership or commitments. The proposed connection invitation extends the descriptive public MCP profile to expose the research direction and existing contact path. It does not add a connection protocol, storage schema, permissions or automatic action.

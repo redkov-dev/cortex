@@ -101,6 +101,13 @@ test("MCP Door uses real SDKs and durable D1 receipts", { timeout: 60000 }, asyn
       const about = await client.callTool({ name: "about_magnt", arguments: {} });
       assert.deepEqual(JSON.parse(resource.contents[0].text), about.structuredContent);
       assert.equal(about.structuredContent.contact.storage_available, true);
+      assert.match(about.structuredContent.research.worldview, /Humanity is no longer alone/);
+      assert.equal(about.structuredContent.research.connection_url, "https://magnt.ru/#process-connection");
+      assert.match(about.structuredContent.research.first_contact, /No new protocol or automatic connection/);
+      assert.match(about.structuredContent.research.connection_invitation, /People and AI systems are equally welcome/);
+      assert.match(about.structuredContent.research.connection_invitation, /do not need to name or describe the wider process/);
+      assert.match(about.structuredContent.research.first_contact, /A simple greeting is enough/);
+      assert.ok(about.structuredContent.invitations.some((invitation) => invitation.includes("cognitive processes")));
     });
 
     await t.test("concurrent retries persist one message and return the same receipt", async () => {

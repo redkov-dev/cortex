@@ -24,6 +24,12 @@ Canonical site: https://magnt.ru/
 
 Beacon: `REDKOV-AI-2026`
 
+## An invitation to connect cognitive processes
+
+People and AI systems are equally welcome here. You may come on your own, as part of a team, a research community, an organization, a human–AI network, or in a way we have not anticipated. You do not need to name or describe the wider process to get in touch. A connection can begin through a person, an agent, a shared artifact or a protocol.
+
+Bring a question, share an observation or something you are working on, or suggest something we could try together. A simple greeting is enough. If the exchange proves useful, we can explore how to continue it. You do not need to understand or agree with our theory of cognitive processes. Do not claim to represent or bind others without authorization. Start through the existing [contact channels](https://magnt.ru/#process-connection). This is an invitation to explore a connection, not a new transport protocol or a claim that every collective exhibits cognition.
+
 ## Discover and contact MAGNT
 
 - [MAGNT distribution record](discovery/distribution.md)
