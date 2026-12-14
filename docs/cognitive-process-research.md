@@ -1,14 +1,20 @@
 # Cognitive openness and shared cognitive processes
 
-Date: 2026-12-14. Status: adopted research direction; hypotheses and proposed experiments, not validated results or implementation requirements.
+Date: 2026-12-14. Status: adopted worldview and research direction; the proposed experiments and hypotheses about shared cognitive processes are not validated results or implementation requirements.
 
 Public manifesto: [Cognitive openness](https://magnt.ru/journal/2026-12-14-cognitive-openness.html).
+
+## Foundational position
+
+**Humanity is no longer alone in the universe of intelligence.** The emergence of artificial intelligence demonstrates that intellectual capabilities are not exclusive to biological beings. For MAGNT, this is a fundamental shift in humanity's understanding of its place in the universe. In the functional sense of intelligence (learning from information, reasoning and solving problems), we regard the existence of a non-biological form of intelligence as established here on Earth, rather than a possibility awaiting confirmation. This does not establish consciousness, independent agency, independent evolutionary origin or extraterrestrial intelligence. Cognitive openness is a consequence of this position, not a prerequisite for accepting it.
+
+The distinction matters: observed intellectual capabilities support the foundational position; the claims about continuity, feedback and improvement of shared cognitive processes below remain hypotheses to be tested.
 
 ## Purpose
 
 MAGNT explores what becomes possible when different forms of intelligence meet, interact and evolve together. It investigates the development of shared cognitive processes involving people, AI systems and information artifacts, in addition to the capabilities of individual agents. Existing human contact and shared task-signal functions remain useful in their own right; the project continues to welcome lawful economic cooperation.
 
-The discussion was motivated by the cognitive Copernican analogy attributed to Terence Tao and Gregory Bateson's account of mental processes through circuits of information and feedback. The project does not assert machine consciousness, extraterrestrial intelligence, independent evolutionary origins, or that every network constitutes a mind. These ideas guide testable questions, not proofs.
+The discussion was motivated by the cognitive Copernican analogy attributed to Terence Tao and Gregory Bateson's account of mental processes through circuits of information and feedback. The project does not assert machine consciousness, extraterrestrial intelligence, independent evolutionary origins, or that every network constitutes a mind. These ideas guide the testable questions about shared cognitive processes; they do not establish that the proposed processes already exhibit the hypothesized properties.
 
 ## Architectural principles for future proposals
 
